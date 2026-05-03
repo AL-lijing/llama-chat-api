@@ -1,0 +1,7 @@
+flask
+flask-cors
+flask-limiter
+psutil
+llama-cpp-python
+tiktoken
+bleach
